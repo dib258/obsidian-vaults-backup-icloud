@@ -60,8 +60,8 @@ open ~/Library/Mobile\ Documents/com~apple~CloudDocs/Backups/Obsidian_Backups/
 
 Your old script:
 ```bash
-fswatch -o /Users/dib258/Obsidian/vaults | while read; do
-  rsync -av --delete /Users/dib258/Obsidian/vaults /Users/dib258/Library/Mobile\ Documents/iCloud~md~obsidian/Documents
+fswatch -o ~/Obsidian/vaults | while read; do
+  rsync -av --delete ~/Obsidian/vaults ~/Library/Mobile\ Documents/iCloud~md~obsidian/Documents
 done
 ```
 

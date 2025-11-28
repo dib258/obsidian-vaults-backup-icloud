@@ -5,18 +5,18 @@
     <!-- Job label (must be unique) -->
     <key>Label</key>
     <string>com.obsidian.backup</string>
-    
+
     <!-- Path to the backup script -->
     <key>ProgramArguments</key>
     <array>
         <string>/bin/bash</string>
-        <string>/Users/dib258/.obsidian/obsidian_backup.sh</string>
+        <string>~/.obsidian/obsidian_backup.sh</string>
     </array>
-    
+
     <!-- Run every 2 hours -->
     <key>StartInterval</key>
     <integer>7200</integer>
-    
+
     <!-- Alternative: Run at specific times (commented out)
     <key>StartCalendarInterval</key>
     <array>
@@ -46,21 +46,21 @@
         </dict>
     </array>
     -->
-    
+
     <!-- Run on load (when system starts) -->
     <key>RunAtLoad</key>
     <true/>
-    
+
     <!-- Standard output/error logging -->
     <key>StandardOutPath</key>
-    <string>/Users/dib258/.obsidian/backup_stdout.log</string>
+    <string>~/.obsidian/backup_stdout.log</string>
     <key>StandardErrorPath</key>
-    <string>/Users/dib258/.obsidian/backup_stderr.log</string>
-    
+    <string>~/.obsidian/backup_stderr.log</string>
+
     <!-- Keep running if it crashes -->
     <key>KeepAlive</key>
     <false/>
-    
+
     <!-- Nice value (lower priority, don't interfere with user work) -->
     <key>Nice</key>
     <integer>10</integer>
