@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <!-- Job label (must be unique) -->
+    <key>Label</key>
+    <string>com.obsidian.backup</string>
+    
+    <!-- Path to the backup script -->
+    <key>ProgramArguments</key>
+    <array>
+        <string>/bin/bash</string>
+        <string>/Users/dib258/.obsidian/obsidian_backup.sh</string>
+    </array>
+    
+    <!-- Run every 2 hours -->
+    <key>StartInterval</key>
+    <integer>7200</integer>
+    
+    <!-- Alternative: Run at specific times (commented out)
+    <key>StartCalendarInterval</key>
+    <array>
+        <dict>
+            <key>Hour</key>
+            <integer>9</integer>
+            <key>Minute</key>
+            <integer>0</integer>
+        </dict>
+        <dict>
+            <key>Hour</key>
+            <integer>13</integer>
+            <key>Minute</key>
+            <integer>0</integer>
+        </dict>
+        <dict>
+            <key>Hour</key>
+            <integer>18</integer>
+            <key>Minute</key>
+            <integer>0</integer>
+        </dict>
+        <dict>
+            <key>Hour</key>
+            <integer>22</integer>
+            <key>Minute</key>
+            <integer>0</integer>
+        </dict>
+    </array>
+    -->
+    
+    <!-- Run on load (when system starts) -->
+    <key>RunAtLoad</key>
+    <true/>
+    
+    <!-- Standard output/error logging -->
+    <key>StandardOutPath</key>
+    <string>/Users/dib258/.obsidian/backup_stdout.log</string>
+    <key>StandardErrorPath</key>
+    <string>/Users/dib258/.obsidian/backup_stderr.log</string>
+    
+    <!-- Keep running if it crashes -->
+    <key>KeepAlive</key>
+    <false/>
+    
+    <!-- Nice value (lower priority, don't interfere with user work) -->
+    <key>Nice</key>
+    <integer>10</integer>
+</dict>
+</plist>
